@@ -37,4 +37,4 @@ numpy==2.4.4
 # Pillow is used here only to read image headers, so the upgrade cannot
 # move a published number.
 Pillow==13.0.0
-PyYAML==6.0.3
+PyYAML==6.0.4
